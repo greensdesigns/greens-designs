@@ -8,11 +8,14 @@ document.body.insertAdjacentHTML('afterbegin',`<nav id="nav"><a class="logo bran
 <a class="btn solid" href="contact.html">Start a project</a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button></nav>`);
 
-document.body.insertAdjacentHTML('beforeend',`<footer><div class="wrap">
-<div><a class="logo" href="index.html">GREENS<b style="color:var(--green)">.</b>DESIGNS</a><p style="margin:10px 0 0;max-width:34ch">Architecture, interiors and landscape. Studio in Cairo, projects across five continents.</p></div>
+document.body.insertAdjacentHTML('beforeend',`<footer>
+<div class="f-top"><div class="f-brand"><a class="brand" href="index.html"><img class="mk l" src="img/mark-light.png" alt=""><span class="logo">GREENS<b>.</b>DESIGNS</span></a>
+<p>Architecture, interiors and landscape. Studio in Cairo, projects across five continents.</p></div>
+<a class="btn solid" href="contact.html">Start a project</a></div>
+<div class="f-grid">
 <div><h4>Explore</h4>${L.map(([h,t])=>`<a href="${h}">${t}</a>`).join('')}</div>
-<div><h4>Contact</h4><a href="https://wa.me/201021400679">WhatsApp +20 102 140 0679</a><span>greensdesign0@gmail.com</span><span style="display:block;padding-top:3px">Cairo, Egypt</span></div>
 <div><h4>Follow</h4><a href="https://www.instagram.com/greens.designs/">Instagram</a><a href="https://www.facebook.com/greensdesign0/">Facebook</a><a href="https://www.linkedin.com/company/greensdesigns/">LinkedIn</a></div>
+<div class="f-contact"><h4>Contact</h4><a class="nw" href="https://wa.me/201021400679">WhatsApp · +20 102 140 0679</a><a class="nw" href="mailto:greensdesign0@gmail.com">greensdesign0@gmail.com</a><span>Cairo, Egypt</span></div>
 </div><div class="copy">© Greens Designs · Islam Hesham</div></footer>
 <a class="wa" href="https://wa.me/201021400679" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.5.7 4.9 2 7L3 29l6.5-2.1c2 1.1 4.2 1.7 6.5 1.7 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm6.1 14.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a>`);
 

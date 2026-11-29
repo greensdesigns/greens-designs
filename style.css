@@ -177,13 +177,26 @@ form .btn{grid-column:1/-1;justify-content:center}
 .closer{background:var(--dark);color:var(--onDark);text-align:center}
 .closer h2{max-width:20ch;margin:0 auto 24px}
 
-footer{background:#0e0f0d;color:#bdbbb4;padding:56px max(5vw,18px) 40px;font-size:14px}
-footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
-footer h4{color:var(--onDark);margin:0 0 10px;font-size:14px}
-footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:var(--green)}
-footer .logo{color:var(--onDark);display:inline}
-footer .copy{max-width:1240px;margin:36px auto 0;border-top:1px solid #2a2b28;padding-top:18px;font-size:13px}
-@media(max-width:760px){footer .wrap{grid-template-columns:1fr 1fr}}
+footer{background:#0e0f0d;color:#bdbbb4;padding:56px max(5vw,18px) 96px;font-size:15px}
+footer>*{max-width:1240px;margin-inline:auto}
+footer .f-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding-bottom:36px;border-bottom:1px solid #2a2b28}
+footer .f-brand{display:flex;flex-direction:column;gap:12px;max-width:440px}
+footer .f-brand .brand{text-decoration:none}
+footer .f-brand .mk{height:48px}
+footer .f-brand p{margin:0;line-height:1.6}
+footer .logo{color:var(--onDark);font-size:clamp(18px,4.6vw,22px)}
+footer .logo b{color:var(--green)}
+footer .f-grid{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:32px;padding:36px 0}
+footer h4{color:var(--onDark);margin:0 0 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-family:Manrope}
+footer .f-grid a,footer .f-grid span{display:block;text-decoration:none;padding:6px 0;color:#bdbbb4}
+footer .f-grid a:hover{color:var(--green)}
+footer .nw{white-space:nowrap}
+footer .copy{border-top:1px solid #2a2b28;padding-top:20px;font-size:13px;color:#8d8b85}
+@media(max-width:700px){footer .f-grid{grid-template-columns:1fr 1fr;gap:28px 20px}footer .f-contact{grid-column:1/-1}footer .f-top .btn{width:100%;justify-content:center}}
+@media(max-width:360px){footer .nw{white-space:normal}}
+/* dark-mode phones: use the light logo mark on the solid bar */
+@media(prefers-color-scheme:dark){nav.solid .brand .d,body.light-top nav .brand .d{display:none}nav.solid .brand .l,body.light-top nav .brand .l{display:block}}
+:root[data-theme=light] nav.solid .brand .l,:root[data-theme=light] body.light-top nav .brand .l{display:none}
 .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3)}
 .mock{background:var(--green);color:#111;text-align:center;font-size:13px;padding:6px;position:relative;z-index:70}
 
