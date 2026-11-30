@@ -1,0 +1,21 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index", "destination": "/", "permanent": true },
+    { "source": "/works", "destination": "/work", "permanent": true },
+    { "source": "/works.html", "destination": "/work", "permanent": true },
+    { "source": "/process", "destination": "/studio", "permanent": true },
+    { "source": "/process.html", "destination": "/studio", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact", "permanent": true },
+    { "source": "/contact-us.html", "destination": "/contact", "permanent": true },
+    { "source": "/not-found", "destination": "/", "permanent": true },
+    { "source": "/not-found.html", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/assets/images/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+    }
+  ]
+}
